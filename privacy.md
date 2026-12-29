@@ -8,8 +8,8 @@ Kathirmandapam is a community matrimonial app for Ambalavasi and Nair families o
 
 ## 1. What we collect
 **You give us, when you create a profile**
-- Your name, and the name of the person managing the profile if it is not you; mobile number, and optionally an alternate or WhatsApp number and email.
-- Gender, date of birth, height, marital status, mother tongue, diet, smoking and drinking habits.
+- Your name, and the name of the person managing the profile if it is not you; mobile number.
+- Gender, date of birth, height, marital status, mother tongue, a short "about me" text, diet, smoking and drinking habits.
 - Community and sub-community (self-declared), family name, native district and native places, nakshatram, and optionally rashi and dosha jathakam. We never ask for a horoscope chart or upload.
 - Education, occupation, employer, and optionally annual income.
 - Where you live now, residency status and willingness to relocate.
